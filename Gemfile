@@ -9,7 +9,7 @@ group :development do
   gem 'lefthook', require: false
   gem 'rake', '~> 13.3', '>= 13.3.1'
   gem 'rbs', '~> 3.9', '>= 3.9.5'
-  gem 'rdoc', '~> 6.15', '>= 6.15.1'
+  gem 'rdoc', '~> 7.2'
   gem 'rspec', '~> 3.13', '>= 3.13.2'
   gem 'rubocop', require: false
 end
